@@ -1,8 +1,8 @@
 {
-    "app":  "1.5.0",
-    "exeUrl":  "https://github.com/polo1364/drink-slot/releases/download/v1.5.0/DrinkSlot.exe",
-    "exeSha256":  "51d813717771002189c7c5736685a8f2a0e0240b57b67cf5b1b2e6e6886ce1d7",
-    "exeSize":  1377280,
+    "app":  "1.5.1",
+    "exeUrl":  "https://github.com/polo1364/drink-slot/releases/download/v1.5.1/DrinkSlot.exe",
+    "exeSha256":  "ce0a87478230dfe6452c95555be40f9ca1057001622a44ac43b439239f28bcfa",
+    "exeSize":  1377792,
     "menu":  "20261213.2057",
     "menuUrl":  "https://raw.githubusercontent.com/polo1364/drink-slot/1c078387828a6042fffa98eabe1f49a8f822e9f8/menus.json",
     "menuSha256":  "b72b79b2b8971a8da36c445311a1ec71c98dd2f424da2d3da6bdf22b6781abb1",
