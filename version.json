@@ -7,5 +7,5 @@
     "menuUrl":  "https://raw.githubusercontent.com/polo1364/drink-slot/1c078387828a6042fffa98eabe1f49a8f822e9f8/menus.json",
     "menuSha256":  "b72b79b2b8971a8da36c445311a1ec71c98dd2f424da2d3da6bdf22b6781abb1",
     "menuBodySha256":  "fe2ae1b0d4080e727c34ef7717d100a86c225ab811aadedcabdda5592b0c31de",
-    "notes":  "全新介面：左邊抽飲料、右邊完整菜單常駐，可切深色／淺色與精簡模式"
+    "notes":  "全新介面：菜單常駐右側，可切深淺色與精簡模式"
 }
