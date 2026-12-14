@@ -1,11 +1,11 @@
 {
-    "app":  "2.1.0",
-    "exeUrl":  "https://github.com/polo1364/drink-slot/releases/download/v2.1.0/DrinkSlot.exe",
-    "exeSha256":  "0c1ff4c5142c243436a54afc74c9a9f826eef7c6d16eae5a25eaef4cb5e32df4",
-    "exeSize":  1521152,
+    "app":  "2.1.1",
+    "exeUrl":  "https://github.com/polo1364/drink-slot/releases/download/v2.1.1/DrinkSlot.exe",
+    "exeSha256":  "e9253e220c375bc8599269cee44423de498b907f367e0a0f155f21c0bac3ce31",
+    "exeSize":  1592832,
     "menu":  "20261213.2057",
     "menuUrl":  "https://raw.githubusercontent.com/polo1364/drink-slot/1c078387828a6042fffa98eabe1f49a8f822e9f8/menus.json",
     "menuSha256":  "b72b79b2b8971a8da36c445311a1ec71c98dd2f424da2d3da6bdf22b6781abb1",
     "menuBodySha256":  "fe2ae1b0d4080e727c34ef7717d100a86c225ab811aadedcabdda5592b0c31de",
-    "notes":  "加上店家商標，選店更好認"
+    "notes":  "46 家店的商標都補齊了"
 }
