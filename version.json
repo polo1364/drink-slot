@@ -1,11 +1,11 @@
 {
-    "app":  "2.2.0",
-    "exeUrl":  "https://github.com/polo1364/drink-slot/releases/download/v2.2.0/DrinkSlot.exe",
-    "exeSha256":  "0639f89f1f4c6ab84b35a361f160d0058773df23696f8bab8691e9055d79674e",
-    "exeSize":  1599488,
+    "app":  "2.3.0",
+    "exeUrl":  "https://github.com/polo1364/drink-slot/releases/download/v2.3.0/DrinkSlot.exe",
+    "exeSha256":  "78f003c34e507358aa357671ae8e00982033060ca8467d6d119d936ddce4fb2f",
+    "exeSize":  1623552,
     "menu":  "20261228.2139",
     "menuUrl":  "https://raw.githubusercontent.com/polo1364/drink-slot/a2c74cc28d10057db0af2b46dcb17e973d893c4a/menus.json",
     "menuSha256":  "c5fa2b3d68ee9bbdd841ec556a4af22c7d0e6f49a5a5e810ebebcdea5b1336b4",
     "menuBodySha256":  "001b415819e30c076c04bf6d59daa7ad0713af83cb188c6f8cdd13a052c43e4f",
-    "notes":  "菜單改版更好讀：分類頁籤、字加深"
+    "notes":  "新增公告：看每次更新了什麼"
 }
